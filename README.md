@@ -69,9 +69,9 @@ Optimiser la gestion administrative et financière des hébergements étudiants 
 
 ## 🚀 Déploiement
 
-Cloner le dépôt :  
+1. Cloner le dépôt :  
 ```bash
 git clone https://github.com/BOUBACARSI/Gestion-hebergement-etudiant
 
-Plus d'informations : elabubakr1161@gmail.com
+2. Plus d'informations : elabubakr1161@gmail.com
 
